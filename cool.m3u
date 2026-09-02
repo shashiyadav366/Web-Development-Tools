@@ -9,7 +9,7 @@
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1788350131~acl=%2f*~id=ef76a65ee39621eaf17c128dca6b6d5e~data=hdntl~hmac=4403364444711490c9db7470716fa497683439b9873265f949216ac11d3bb0c5"}
 https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd?|cookie=hdntl=exp=1788350131~acl=%2f*~id=ef76a65ee39621eaf17c128dca6b6d5e~data=hdntl~hmac=4403364444711490c9db7470716fa497683439b9873265f949216ac11d3bb0c5&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@sayan10(Android/15)
 
-#EXTM3U
+
 
 #EXTINF:-1 tvg-id="Cricbuzz" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/600_144.png" group-title="Sports",Cricbuzz
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/302020.ts
